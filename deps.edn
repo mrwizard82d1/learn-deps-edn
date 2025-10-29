@@ -1,0 +1,9 @@
+{
+ ;; The author use `src/clj` based on his experience with combined
+ ;; Clojure / ClojureScript projects. The front end (ClojureScript) code
+ ;; would be in the directory, `src/cljs`, and the back end (Clojure) code
+ ;; would be in the directory, `src/clj`.
+ :paths ["src"]
+
+ ;; Add the project dependencies
+ :deps {org.clojure/clojure {:mvn/version "1.12.3"}}}
